@@ -20,7 +20,8 @@
 <div class="header-buttons">
     <a href="https://forms.edunexttechnologies.com/forms/dps-agra/registration/"><button
         class="button2 rounded-1">Online Admission</button></a>
-    <a href="https://dpsagra.edunexttechnologies.com/"><button class="button1 rounded-1">ERP Login</button></a>
+    <a href="https://dpsagra.edunexttechnologies.com/Index" target="_blank" rel="noopener noreferrer"
+        class="button1 rounded-1">ERP Login</a>
     <a href="https://edunexttechnologies.com/portal-help.php"><button class="button1 rounded-1">Mobile App</button></a>
 </div>
 
