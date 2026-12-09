@@ -224,6 +224,21 @@ marquee {
   border-bottom:1px solid #DEE2E6;
   
 }
+
+/* Mobile menu is off-canvas, so the empty navbar bar should not leave a white gap */
+@media (max-width: 768px) {
+  .main-nav {
+    background: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .main-nav > .container-fluid {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
 .main-nav .nav-link{
     position: relative;
     color: #173F2A;
