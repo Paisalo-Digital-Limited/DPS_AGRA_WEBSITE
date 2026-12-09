@@ -918,6 +918,37 @@
             transform: scale(1.01);
         }
 
+        .hero-banner .carousel-indicators {
+            margin-bottom: 0.6rem;
+        }
+
+        .hero-banner .carousel-indicators [data-bs-target] {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 0;
+        }
+
+        .hero-banner .carousel-control-prev,
+        .hero-banner .carousel-control-next {
+            display: flex;
+            top: 0;
+            bottom: 0;
+            width: 8%;
+            transform: none;
+            opacity: 1;
+        }
+
+        .hero-banner .carousel-control-prev {
+            left: 0;
+            justify-content: center;
+        }
+
+        .hero-banner .carousel-control-next {
+            right: 0;
+            justify-content: center;
+        }
+
         /* @media(max-width:768px) {
 
             .hero-banner img {
@@ -2901,17 +2932,40 @@ FOCUS
   </nav>
     <main>
         <section class="hero-banner">
-            <a href="https://forms.edunexttechnologies.com/forms/dps-agra/Enquiry-new/" target="_blank">
-
-                <picture>
-
-                    <source media="(max-width:768px)" srcset="img/Mobile-banner.jpg">
-
-                    <img src="img/AGRA-Website-Banner-new-9-9-26.jpeg" alt="Admissions Open 2026-27">
-
-                </picture>
-
-            </a>
+            <div id="heroBannerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Samanvay Haat"></button>
+                    <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="1"
+                        aria-label="Admissions Open"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <picture>
+                            <source media="(max-width:768px)" srcset="img/mobile_banner_480.png">
+                            <img src="img/web_banner_1024.png" alt="Coming Soon Samanvay Haat at DPS Agra">
+                        </picture>
+                    </div>
+                    <div class="carousel-item">
+                        <a href="https://forms.edunexttechnologies.com/forms/dps-agra/Enquiry-new/" target="_blank">
+                            <picture>
+                                <source media="(max-width:768px)" srcset="img/Mobile-banner.jpg">
+                                <img src="img/AGRA-Website-Banner-new-9-9-26.jpeg" alt="Admissions Open 2026-27">
+                            </picture>
+                        </a>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroBannerCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroBannerCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
         </section>
         <section class="school-highlights">
             <div class="highlight-mask">
