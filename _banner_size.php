@@ -1,7 +1,7 @@
 <?php
 $files = [
-  'img/web_banner_1024.png',
-  'img/mobile_banner_480.png',
+  'img/carnival_web_banner.png',
+  'img/Carnival_mobile_banner.png',
   'img/AGRA-Website-Banner-new-9-9-26.jpeg',
   'img/Mobile-banner.jpg',
 ];
